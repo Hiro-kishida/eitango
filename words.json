@@ -1,0 +1,149 @@
+[
+  {
+    "id": "embark",
+    "word": "embark",
+    "meaning": "乗り出す、始める",
+    "pattern": "embark on 〜",
+    "sentence": "And that was the day she finally embarked on her own adventure.",
+    "translation": "そしてその日、彼女はついに自分自身の冒険に乗り出した。",
+    "story": "駅のホームで、彼女は小さなリュックをぎゅっと握りしめていた。胸はどきどきしていた。少し怖かった。でも、母からもらった手紙を思い出した瞬間、不安の中に小さな勇気が生まれた。電車のドアが開いた。彼女は深く息を吸い、顔を上げた。",
+    "world": "冒険",
+    "level": "中学〜高校",
+    "tags": [
+      "journey",
+      "challenge",
+      "start"
+    ]
+  },
+  {
+    "id": "hesitate",
+    "word": "hesitate",
+    "meaning": "ためらう",
+    "pattern": "hesitate to 動詞",
+    "sentence": "For the first time, he did not hesitate to speak.",
+    "translation": "初めて、彼は話すことをためらわなかった。",
+    "story": "教室が静まり返った。彼は答えを知っていたが、いつもなら手を上げられなかった。間違えたらどうしよう。笑われたらどうしよう。でも、今日は違った。先生の目がやさしくうなずいた。",
+    "world": "学校",
+    "level": "中学",
+    "tags": [
+      "feeling",
+      "school"
+    ]
+  },
+  {
+    "id": "realize",
+    "word": "realize",
+    "meaning": "気づく、理解する",
+    "pattern": "realize that S V",
+    "sentence": "Then she realized that the answer had been inside her all along.",
+    "translation": "そのとき彼女は、答えはずっと自分の中にあったのだと気づいた。",
+    "story": "何度探しても、地図の最後の印は見つからなかった。友だちは去り、雨も降り始めた。彼女はあきらめかけた。でも、古いノートを開いた瞬間、最初の日に自分で書いた一文が目に入った。",
+    "world": "ファンタジー",
+    "level": "中学",
+    "tags": [
+      "notice",
+      "understand"
+    ]
+  },
+  {
+    "id": "remind",
+    "word": "remind",
+    "meaning": "思い出させる",
+    "pattern": "remind A of B",
+    "sentence": "The old song reminded him of the promise he had almost forgotten.",
+    "translation": "その古い歌は、彼が忘れかけていた約束を思い出させた。",
+    "story": "夕方の商店街に、なつかしいメロディーが流れた。彼は足を止めた。小学生のころ、親友と交わした約束が胸に戻ってきた。あのときの笑顔も、夕焼けの色も、はっきりと思い出した。",
+    "world": "日常",
+    "level": "中学",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "avoid",
+    "word": "avoid",
+    "meaning": "避ける",
+    "pattern": "avoid 動詞ing",
+    "sentence": "She stopped avoiding the truth and finally opened the letter.",
+    "translation": "彼女は真実を避けるのをやめ、ついにその手紙を開いた。",
+    "story": "机の引き出しには、一通の手紙が眠っていた。彼女は何日も見て見ぬふりをしていた。読むのが怖かった。けれど、逃げている時間のほうがもっと苦しくなっていた。",
+    "world": "ドラマ",
+    "level": "中学",
+    "tags": [
+      "choice",
+      "truth"
+    ]
+  },
+  {
+    "id": "suggest",
+    "word": "suggest",
+    "meaning": "提案する、示唆する",
+    "pattern": "suggest 動詞ing / suggest that S V",
+    "sentence": "His quiet smile suggested that he already knew the secret.",
+    "translation": "彼の静かな笑顔は、彼がすでに秘密を知っていることを示していた。",
+    "story": "誰も真実を口にしなかった。部屋には重い沈黙が落ちていた。しかし、彼だけは少し笑っていた。その笑顔は、答えを知っている人のものだった。",
+    "world": "ミステリー",
+    "level": "高校",
+    "tags": [
+      "hint",
+      "mystery"
+    ]
+  },
+  {
+    "id": "allow",
+    "word": "allow",
+    "meaning": "許す、可能にする",
+    "pattern": "allow A to 動詞",
+    "sentence": "That small act of courage allowed her to change her future.",
+    "translation": "その小さな勇気ある行動が、彼女に未来を変えることを可能にした。",
+    "story": "彼女の声は震えていた。でも、言わなければ何も変わらない。たった一言だった。けれど、その一言が、閉じていた扉を少しだけ開いた。",
+    "world": "青春",
+    "level": "中学",
+    "tags": [
+      "courage"
+    ]
+  },
+  {
+    "id": "continue",
+    "word": "continue",
+    "meaning": "続ける",
+    "pattern": "continue to 動詞 / continue 動詞ing",
+    "sentence": "Even after everyone left, he continued to practice in the empty gym.",
+    "translation": "みんなが帰ったあとも、彼は空っぽの体育館で練習を続けた。",
+    "story": "試合には負けた。悔しくて、言葉も出なかった。仲間たちは帰っていった。でも彼は、ボールを拾い上げた。床に響く音だけが、夜の体育館に残った。",
+    "world": "スポーツ",
+    "level": "中学",
+    "tags": [
+      "effort"
+    ]
+  },
+  {
+    "id": "decide",
+    "word": "decide",
+    "meaning": "決める",
+    "pattern": "decide to 動詞",
+    "sentence": "At last, he decided to believe in himself.",
+    "translation": "ついに彼は、自分を信じることに決めた。",
+    "story": "何度も失敗した。周りの声も気になった。もうやめようかと思った。でも、鏡の中の自分を見たとき、まだ終わっていないと感じた。",
+    "world": "成長",
+    "level": "中学",
+    "tags": [
+      "choice"
+    ]
+  },
+  {
+    "id": "notice",
+    "word": "notice",
+    "meaning": "気づく",
+    "pattern": "notice A / notice that S V",
+    "sentence": "Only then did she notice the tiny light shining under the door.",
+    "translation": "そのときになって初めて、彼女はドアの下で小さな光が輝いていることに気づいた。",
+    "story": "部屋は暗く、外では風が鳴っていた。彼女は出口を探していたが、どこにも見つからなかった。あきらめかけて座り込んだその瞬間、床に細い光の線が見えた。",
+    "world": "冒険",
+    "level": "中学",
+    "tags": [
+      "find",
+      "light"
+    ]
+  }
+]

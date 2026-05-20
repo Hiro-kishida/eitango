@@ -1,0 +1,388 @@
+:root {
+  --bg: #f8faf9;
+  --surface: #ffffff;
+  --surface-soft: #ecfdf5;
+  --text: #10201c;
+  --muted: #5d6f69;
+  --teal: #0f766e;
+  --teal-dark: #115e59;
+  --coral: #fb7185;
+  --line: #dbe7e3;
+  --shadow: 0 18px 40px rgba(15, 118, 110, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(20, 184, 166, 0.14), transparent 32rem),
+    linear-gradient(180deg, #f8faf9 0%, #effaf6 100%);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-header {
+  padding: max(20px, env(safe-area-inset-top)) 18px 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: var(--teal-dark);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(2rem, 8vw, 4rem);
+  line-height: 1;
+}
+
+.lead {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.install-button,
+.primary-button {
+  border: none;
+  border-radius: 999px;
+  background: var(--teal);
+  color: white;
+  padding: 11px 16px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.install-button:active,
+.primary-button:active {
+  transform: translateY(1px);
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 18px 40px;
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 12px;
+  margin: 8px 0 16px;
+}
+
+.search-box,
+.select-box {
+  background: rgba(255,255,255,0.86);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 8px 20px rgba(15, 118, 110, 0.06);
+}
+
+.search-box span,
+.select-box span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+input,
+select {
+  border: none;
+  background: transparent;
+  outline: none;
+  color: var(--text);
+  min-width: 0;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 0 0 16px;
+}
+
+.stats div {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 13px;
+  box-shadow: 0 8px 20px rgba(15, 118, 110, 0.06);
+}
+
+.stats strong {
+  display: block;
+  font-size: 1.55rem;
+  color: var(--teal-dark);
+}
+
+.stats span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.hint {
+  background: linear-gradient(135deg, #ffffff 0%, #ecfdf5 100%);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 16px;
+  margin: 0 0 18px;
+  box-shadow: var(--shadow);
+}
+
+.hint h2 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+}
+
+.hint p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.cards {
+  display: grid;
+  gap: 16px;
+}
+
+.card {
+  background: rgba(255,255,255,0.94);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  animation: rise 0.25s ease-out both;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.word-block {
+  min-width: 0;
+}
+
+.word {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 11vw, 4rem);
+  line-height: 0.95;
+  color: var(--teal-dark);
+  word-break: break-word;
+}
+
+.meta {
+  margin: 8px 0 0;
+  color: var(--muted);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 4px 9px;
+  background: var(--surface-soft);
+  color: var(--teal-dark);
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.icon-button {
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--text);
+  border-radius: 999px;
+  padding: 9px 12px;
+  cursor: pointer;
+}
+
+.icon-button.active {
+  background: #fff1f2;
+  border-color: #fecdd3;
+  color: #be123c;
+}
+
+.sections {
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+details {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fbfefd;
+  overflow: hidden;
+}
+
+summary {
+  cursor: pointer;
+  padding: 13px 14px;
+  font-weight: 800;
+  color: var(--teal-dark);
+}
+
+.detail-content {
+  padding: 0 14px 14px;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+.sentence {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+}
+
+.translation {
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.check-row {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.check-button {
+  border: none;
+  border-radius: 999px;
+  padding: 11px 14px;
+  background: #e6fffb;
+  color: var(--teal-dark);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.check-button.known {
+  background: var(--teal);
+  color: white;
+}
+
+.weak-button {
+  border: none;
+  border-radius: 999px;
+  padding: 11px 14px;
+  background: #fff1f2;
+  color: #be123c;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.weak-button.weak {
+  background: var(--coral);
+  color: white;
+}
+
+.empty-state {
+  text-align: center;
+  background: white;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  padding: 24px;
+}
+
+.app-footer {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px 18px 36px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+code {
+  background: #e8f7f4;
+  padding: 2px 6px;
+  border-radius: 7px;
+}
+
+@media (max-width: 740px) {
+  .app-header {
+    display: block;
+  }
+
+  .install-button {
+    margin-top: 16px;
+    width: 100%;
+  }
+
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .card-top {
+    display: block;
+  }
+
+  .actions {
+    margin-top: 12px;
+    flex-direction: row;
+  }
+
+  .icon-button {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    animation: none;
+  }
+}

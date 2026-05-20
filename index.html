@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>物語英単語</title>
+  <meta name="description" content="ラスト一文ストーリーで英単語を覚えるPWA教材">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="物語英単語">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">Story Vocabulary</p>
+      <h1>物語英単語</h1>
+      <p class="lead">ラスト一文から、英単語を記憶に残す。</p>
+    </div>
+    <button id="installButton" class="install-button" hidden>ホーム画面に追加</button>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="単語検索と表示切替">
+      <label class="search-box">
+        <span>検索</span>
+        <input id="searchInput" type="search" placeholder="embark / 乗り出す / 冒険">
+      </label>
+
+      <label class="select-box">
+        <span>世界観</span>
+        <select id="worldFilter">
+          <option value="">すべて</option>
+        </select>
+      </label>
+
+      <label class="select-box">
+        <span>表示</span>
+        <select id="modeSelect">
+          <option value="learn">学習モード</option>
+          <option value="review">復習モード</option>
+          <option value="weak">苦手だけ</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="stats" aria-label="学習状況">
+      <div>
+        <strong id="totalCount">0</strong>
+        <span>語</span>
+      </div>
+      <div>
+        <strong id="knownCount">0</strong>
+        <span>覚えた</span>
+      </div>
+      <div>
+        <strong id="weakCount">0</strong>
+        <span>苦手</span>
+      </div>
+    </section>
+
+    <section class="hint">
+      <h2>使い方</h2>
+      <p>まず単語だけ見ます。次に「意味」「型」「ラスト一文」「物語」を順番に開きます。覚えたらチェック、まだ不安なら苦手に入れます。</p>
+    </section>
+
+    <section id="cards" class="cards" aria-live="polite"></section>
+
+    <section id="emptyState" class="empty-state" hidden>
+      <h2>表示できる単語がありません</h2>
+      <p>検索条件を変えるか、復習モードを切り替えてください。</p>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>データは <code>words.json</code> を編集すると増やせます。チェック状況はこの端末内に保存されます。</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
